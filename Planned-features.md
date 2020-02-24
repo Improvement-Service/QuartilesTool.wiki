@@ -5,7 +5,8 @@
 * Allow the option to select comparator - **could be all LAs, family group, or a sinlge comparator**
 * Allow the option to select all indicators, by type **i.e. performance, cost, satisfaction**, or by service area(s)
 * Display with three tabs:
-    1. A table which shows all local authorities with the number and percentage of indicators by quartile - _add a button to select number or percentage_
+    
+1. A table which shows all local authorities with the number and percentage of indicators by quartile - _add a button to select number or percentage_
     
 2.A table with change over time by quatile - _add a button to select number or percentage_
     
